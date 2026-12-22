@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les 70 ans de [Prénom] — Château de Montceau</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a href="#top" class="nav__brand">70 ans de [Prénom]</a>
+      <button
+        class="nav__toggle"
+        id="navToggle"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#programme">Programme</a></li>
+        <li><a href="#theme">Le thème</a></li>
+        <li><a href="#infos">Infos pratiques</a></li>
+        <li><a href="#souvenirs">Souvenirs</a></li>
+        <li><a href="#rsvp" class="nav__cta">RSVP</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Hero / Accueil -->
+    <section class="hero">
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <p class="badge">Thème : Sosies (ou presque)</p>
+        <h1 class="hero__title">
+          Les 70 ans de [Prénom de mon père]<br />
+          <span>Château de Montceau</span>
+        </h1>
+        <p class="hero__subtitle">
+          Un long week-end de fête, de rires et de retrouvailles à Prissé, en Bourgogne du Sud.<br />
+          Du [Vendredi XX] au [Dimanche XX mois 2027] — ~50 invités de toutes générations.
+        </p>
+        <div class="hero__actions">
+          <a href="#infos" class="btn btn--ghost">Infos pratiques</a>
+          <a href="#theme" class="btn btn--ghost">Le thème &amp; idées</a>
+          <a href="#rsvp" class="btn btn--primary">Répondre (RSVP)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Le week-end & programme -->
+    <section class="section" id="programme">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Le programme</p>
+          <h2>Un long week-end au château</h2>
+          <p class="section__lead">
+            Rien d'obligatoire, tout pour profiter ensemble à son rythme. Les horaires exacts
+            sont faciles à ajuster et seront confirmés quelques semaines avant le jour J.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="day-card reveal">
+            <div class="day-card__header">
+              <span class="day-card__tag">Jour 1</span>
+              <h3>Vendredi — Arrivée &amp; retrouvailles</h3>
+            </div>
+            <ul class="schedule">
+              <li>
+                <span class="schedule__time">17h00</span>
+                <div>
+                  <strong>Accueil &amp; installation</strong>
+                  <p>Arrivée progressive au château, découverte des lieux et des chambres.</p>
+                </div>
+              </li>
+              <li>
+                <span class="schedule__time">19h30</span>
+                <div>
+                  <strong>Apéritif d'ouverture</strong>
+                  <p>Verre de bienvenue, premiers clins d'œil et mise en jambes décontractée.</p>
+                </div>
+              </li>
+              <li>
+                <span class="schedule__time">20h30</span>
+                <div>
+                  <strong>Dîner convivial</strong>
+                  <p>Un repas simple et chaleureux pour se retrouver entre générations.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="day-card day-card--featured reveal">
+            <div class="day-card__header">
+              <span class="day-card__tag">Jour 2</span>
+              <h3>Samedi — La grande journée des 70 ans</h3>
+            </div>
+            <ul class="schedule">
+              <li>
+                <span class="schedule__time">Matin</span>
+                <div>
+                  <strong>Douceur matinale &amp; jeux</strong>
+                  <p>Petit-déjeuner libre, balade dans les vignes et animations intergénérationnelles dans le parc.</p>
+                </div>
+              </li>
+              <li>
+                <span class="schedule__time">19h00</span>
+                <div>
+                  <strong>Arrivée des « Sosies (ou presque) »</strong>
+                  <p>Cocktail festif, photo de groupe devant le château et défilé bon enfant.</p>
+                </div>
+              </li>
+              <li>
+                <span class="schedule__time">20h30</span>
+                <div>
+                  <strong>Dîner de fête (traiteur local)</strong>
+                  <p>Repas principal préparé par notre traiteur local, discours, surprises et gâteau d'anniversaire.</p>
+                </div>
+              </li>
+              <li>
+                <span class="schedule__time">23h00</span>
+                <div>
+                  <strong>Soirée dansante</strong>
+                  <p>Sonorisation assurée sur place : préparez vos meilleurs titres dans le formulaire RSVP !</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="day-card reveal">
+            <div class="day-card__header">
+              <span class="day-card__tag">Jour 3</span>
+              <h3>Dimanche — Brunch &amp; détente</h3>
+            </div>
+            <ul class="schedule">
+              <li>
+                <span class="schedule__time">11h00</span>
+                <div>
+                  <strong>Grand brunch dominical</strong>
+                  <p>On prolonge le plaisir autour d'un brunch généreux pour refaire la soirée.</p>
+                </div>
+              </li>
+              <li>
+                <span class="schedule__time">Après-midi</span>
+                <div>
+                  <strong>Détente &amp; départs libres</strong>
+                  <p>Pétanque, jeux de société, sieste au soleil et derniers au revoir sans se presser.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Thème « Sosies (ou presque) » -->
+    <section class="section section--tinted" id="theme">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Le code de la soirée</p>
+          <h2>Thème : « Sosies (ou presque) »</h2>
+          <p class="section__lead">
+            Un cadre de château, une ambiance chic mais zéro prise de tête : le <em>« ou presque »</em>
+            est justement là pour encourager l'autodérision, les clins d'œil et les costumes faits maison.
+          </p>
+        </div>
+
+        <div class="rules-bar reveal">
+          <div class="rule">
+            <strong>Zéro pression</strong>
+            <span>Un simple accessoire ou un détail suffit largement pour jouer le jeu.</span>
+          </div>
+          <div class="rule">
+            <strong>Tout est permis</strong>
+            <span>Légende du rock, personnage culte, star locale ou hommage à [Prénom].</span>
+          </div>
+          <div class="rule">
+            <strong>Coin dépannage</strong>
+            <span>Des lunettes, chapeaux, boas et accessoires seront prévus sur place.</span>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="idea-card reveal">
+            <span class="idea-card__num">01</span>
+            <h3>Chanson &amp; musique</h3>
+            <p>
+              Une perruque, un perfecto, un micro en carton ou des lunettes teintées :
+              tous les grands classiques français et internationaux sont les bienvenus.
+            </p>
+          </article>
+          <article class="idea-card reveal">
+            <span class="idea-card__num">02</span>
+            <h3>Cinéma &amp; séries</h3>
+            <p>
+              Chapeau de détective, lunettes rondes, imperméable iconique ou tenue de gala façon
+              James Bond version Bourgogne.
+            </p>
+          </article>
+          <article class="idea-card reveal">
+            <span class="idea-card__num">03</span>
+            <h3>« Ou presque » express</h3>
+            <p>
+              Un T-shirt détourné, une moustache postiche et beaucoup de conviction. Plus c'est
+              approximatif, plus on rit.
+            </p>
+          </article>
+          <article class="idea-card reveal">
+            <span class="idea-card__num">04</span>
+            <h3>Duos &amp; trios</h3>
+            <p>
+              En couple, entre frères et sœurs ou parents-enfants : les duos célèbres font toujours
+              leur petit effet sur les photos.
+            </p>
+          </article>
+          <article class="idea-card idea-card--accent reveal">
+            <span class="idea-card__num">05</span>
+            <h3>Sosies de [Prénom]</h3>
+            <p>
+              Notre catégorie favorite : recréer une tenue culte, une coupe de cheveux ou une expression
+              de mon père à travers les époques !
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Infos pratiques & accès -->
+    <section class="section" id="infos">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Logistique</p>
+          <h2>Infos pratiques &amp; accès</h2>
+          <p class="section__lead">
+            Tout ce qu'il faut pour préparer votre venue sereinement au Château de Montceau.
+          </p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card reveal">
+            <h3>Adresse &amp; itinéraire</h3>
+            <p class="info-card__highlight">
+              Château de Montceau<br />
+              91 Montée de Montceau<br />
+              71960 Prissé, France
+            </p>
+            <p>
+              Situé à quelques minutes de Mâcon (gare TGV Mâcon-Loché à ~15 min et accès facile
+              depuis l'A6).
+            </p>
+            <a
+              class="btn btn--outline"
+              href="https://www.google.com/maps/search/?api=1&query=91+Mont%C3%A9e+de+Montceau+71960+Priss%C3%A9+France"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ouvrir dans Google Maps ↗
+            </a>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Hébergement &amp; week-end</h3>
+            <p>
+              Précisez vos nuits de présence dans le formulaire RSVP afin que nous puissions
+              organiser au mieux la répartition sur place et les gîtes / chambres aux alentours.
+            </p>
+            <p>
+              <strong>Pensez à prévoir :</strong> une petite laine pour les soirées en extérieur,
+              des chaussures confortables pour le parc et votre tenue (ou accessoire) du samedi soir.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Contacts organisation</h3>
+            <p>
+              <strong>Sur place (mon frère) :</strong> [Prénom du frère]<br />
+              <a href="tel:+33600000000">[06 00 00 00 00]</a>
+            </p>
+            <p>
+              <strong>Coordination famille :</strong> [Ton prénom]<br />
+              <a href="mailto:exemple@email.com">[exemple@email.com]</a>
+            </p>
+            <p class="info-card__note">
+              Bon à savoir : la <strong>sonorisation est déjà entièrement assurée</strong> sur place.
+              Inutile d'apporter des enceintes — vos idées de chansons suffisent !
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Formulaire RSVP -->
+    <section class="section section--tinted" id="rsvp">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Votre réponse</p>
+          <h2>Confirmer votre présence (RSVP)</h2>
+          <p class="section__lead">
+            Merci de répondre avant le <strong>[Date limite]</strong> pour nous aider à finaliser
+            le traiteur et l'organisation du week-end.
+          </p>
+        </div>
+
+        <!--
+          POUR RECEVOIR LES RÉPONSES VIA FORMSPREE :
+          1. Créez un formulaire gratuit sur https://formspree.io
+          2. Remplacez "VOTRE_ID_FORMSPREE" ci-dessous par votre identifiant.
+        -->
+        <form
+          class="rsvp-form reveal"
+          id="rsvpForm"
+          action="https://formspree.io/f/VOTRE_ID_FORMSPREE"
+          method="POST"
+        >
+          <div class="form-row">
+            <div class="form-field">
+              <label for="nom">Nom et prénom *</label>
+              <input type="text" id="nom" name="nom" required placeholder="Ex. Camille Dupont" />
+            </div>
+            <div class="form-field">
+              <label for="invites">Nombre de personnes *</label>
+              <input type="number" id="invites" name="nombre_personnes" min="1" max="10" value="1" required />
+            </div>
+          </div>
+
+          <fieldset class="form-field">
+            <legend>Votre présence sur le week-end *</legend>
+            <div class="checkbox-group">
+              <label class="checkbox-pill">
+                <input type="checkbox" name="presence" value="Vendredi soir" />
+                <span>Vendredi</span>
+              </label>
+              <label class="checkbox-pill">
+                <input type="checkbox" name="presence" value="Samedi (journée & soirée)" checked />
+                <span>Samedi</span>
+              </label>
+              <label class="checkbox-pill">
+                <input type="checkbox" name="presence" value="Dimanche brunch" />
+                <span>Dimanche</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="regime">Régime alimentaire / allergies (pour le traiteur)</label>
+              <input type="text" id="regime" name="regime_allergies" placeholder="Ex. Végétarien, sans gluten, aucune…" />
+            </div>
+            <div class="form-field">
+              <label for="sosie">Idée de « sosie (ou presque) » (optionnel)</label>
+              <input type="text" id="sosie" name="idee_sosie" placeholder="Gardez la surprise si vous préférez !" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="chanson">Une chanson incontournable pour la playlist</label>
+            <input type="text" id="chanson" name="chanson_playlist" placeholder="Artiste — Titre" />
+          </div>
+
+          <div class="form-field">
+            <label for="message">Un mot libre (enfants, heure d'arrivée, question…)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Écrivez-nous ce que vous voulez…"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary btn--large" id="rsvpSubmit">
+              Envoyer ma réponse
+            </button>
+            <p class="form-hint">
+              Réponse modifiée plus tard ? Envoyez simplement un petit message à la famille.
+            </p>
+          </div>
+
+          <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 6. Livre d'or / Galerie -->
+    <section class="section" id="souvenirs">
+      <div class="container">
+        <div class="gallery-banner reveal">
+          <div>
+            <p class="eyebrow">Souvenirs partagés</p>
+            <h2>Galerie &amp; livre d'or</h2>
+            <p>
+              Pendant et après le week-end, retrouvez toutes les photos des sosies, des discours
+              et des meilleurs moments dans notre album partagé. N'hésitez pas à y ajouter vos clichés !
+            </p>
+          </div>
+          <div class="gallery-banner__actions">
+            <a
+              class="btn btn--primary"
+              href="https://photos.google.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ouvrir l'album Google Photos ↗
+            </a>
+            <p class="form-hint">Lien à remplacer par votre album partagé.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>Les 70 ans de [Prénom de mon père] · Château de Montceau, Prissé</p>
+      <a href="#top">Haut de page ↑</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
